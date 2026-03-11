@@ -34,4 +34,4 @@ Este script faz o seguinte:
 2. Baixe o script direto para o Termux:
 
 ```bash
-curl -O https://URL_DO_SEU_SCRIPT/instalador-debian.sh
+curl -O https://github.com/vtzmods/script-install-debian
